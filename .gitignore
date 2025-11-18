@@ -1,0 +1,4 @@
+ics-603-reflection-manager-assignment-bonus/src_v3/.env
+ics-603-reflection-manager-assignment-bonus/src_v3/backend/.env
+*.pyc
+ics-603-reflection-manager-assignment-bonus/src_v3/front-end/.sesskey
